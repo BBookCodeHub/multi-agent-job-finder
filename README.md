@@ -110,6 +110,18 @@ Initial runs, December 22 to 27, 2026:
 
 The scripts behind it are covered by 256 automated tests, all passing as of December 28, 2026.
 
+## Testing the Manager
+
+An honesty check is only useful if it catches dishonest work. On December 30, 2026, I ran a test with false claims planted in copies of the tailored resumes. They were subtle changes, such as "coordinated" becoming "led".
+
+| Test | Result |
+|------|--------|
+| 8 subtle false claims across 4 resumes | Manager caught all 8 |
+| 1 honest resume, as a control | Passed with no false alarms |
+| 3 cruder false claims, such as a changed number | Blocked by the scripts before a resume was built |
+
+**Limits of this test:** it's a small sample with a single honest resume. It also wasn't fully blind, because the project's shared instructions mention this kind of test. Claude wrote the false claims and also powers the Manager, so claims written by a person could be harder to catch. That's one reason a human still reviews every resume.
+
 ## A few things I figured out along the way
 
 - **There is no universal ATS score.** Employers' systems don't share a standard, so mine is labeled an *estimated match*: how much of a posting the resume honestly covers.
