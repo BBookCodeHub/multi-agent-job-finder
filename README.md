@@ -99,7 +99,9 @@ Each run ends in an Excel tracker. The weekly tab ranks the matches and shows ea
 
 ## Early performance
 
-Initial runs, December 22 to 27, 2026:
+The December 27 run alone screened 15,474 postings across 133 company boards. Each run checks every listed posting by title and date opened, and saves only new ones that are recent and match the target roles.
+
+This is what happened to the jobs saved across the initial runs, December 22 to 27, 2026:
 
 | Stage | Jobs |
 |-------|------|
